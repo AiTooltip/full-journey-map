@@ -15,13 +15,15 @@ Made by Jad at [AI Tooltip](https://aitooltip.com).
 | **Entry point** | How do people arrive: a shared link, an email, a notification? Does each one open the right place (a deep link), even when they're signed out? |
 | **Fallback** | What happens when things don't go perfectly: two people at once, an email that never arrives, changing your mind? |
 
+Plus anything else it finds on the journey (at most 5, worst first): people not coming back, a long road to the main job, asking for trust too early, dead ends. It sticks to the journey, between screens and outside the app; for problems inside one screen, use a UX review.
+
 ## What it does
 
 | Step | What happens | You |
 |---|---|---|
 | 1 | It reads your app and works out what it does, who uses it and their main jobs. | Say go, or correct it. |
 | 2 | It walks the full journey as each person, from first hearing about the app to coming back a week later, including the inbox and the group chat. | Nothing. |
-| 3 | It checks the 4 gaps and notes what's missing, with the evidence. | Nothing. |
+| 3 | It checks the 4 gaps, plus any other journey gaps, and notes what's missing, with the evidence. | Nothing. |
 | 4 | It draws the whole journey on one page, `full-journey-map.html`, with every step marked handled, partly or missing. | Look at it. |
 | 5 | It proposes fixes, worst first. For design choices it offers a familiar, a simpler and a bold way. | Pick. Nothing changes without your yes. |
 
