@@ -33,23 +33,29 @@ It works on an app you've already built (it reads the code and, if it can, runs 
 
 Install it per project, not in your Claude account.
 
+### The easy way: paste the link
+
+Open your app's folder in Claude Code and send:
+
+> Install the skill from https://github.com/AiTooltip/full-journey-map into this project.
+
+Then start a new session so the skill loads, and type:
+
+```
+/full-journey-map
+```
+
+### Or install it yourself
+
 1. Download [full-journey-map.zip](https://github.com/AiTooltip/full-journey-map/raw/main/full-journey-map.zip) and unzip it, or clone this repo.
 2. Put the `full-journey-map` folder inside your app's folder.
-3. Open that folder in Claude Code and send:
-
-   > Install the full-journey-map skill from the full-journey-map folder into this project.
-
-   Or do it yourself, in your app's folder:
+3. In your app's folder, run:
 
    ```bash
    mkdir -p .claude/skills && cp -R full-journey-map .claude/skills/
    ```
 
-4. Start a new session so the skill loads, then type:
-
-   ```
-   /full-journey-map
-   ```
+4. Start a new session so the skill loads, then type `/full-journey-map`.
 
 ## Don't want to install anything?
 
